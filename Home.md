@@ -1,4 +1,4 @@
-# Welcome to the Proyecto_Embebidos-GabineteCultivo wiki!
+# Bienvenido al Gabinete de Cultivo Interactivo !
 
 ## Objetivo General
 Desarrollar un sistema embebido que permita generar un ambiente controlado para cultivo de plantas de difícil cuidado o que no sean endémicas de la región de estudio. 
