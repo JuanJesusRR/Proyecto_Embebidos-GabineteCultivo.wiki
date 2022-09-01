@@ -32,5 +32,5 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 
 ## Medición de insumos
 (Pendiente)
-
+### Sensores Datasheet
 
