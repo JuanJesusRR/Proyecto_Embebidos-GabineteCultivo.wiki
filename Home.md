@@ -33,5 +33,6 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 ## Medición de insumos
 (Pendiente)
 ### Sensores Datasheet
-[lm555.pdf](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/files/9485796/lm555.pdf)
+[DHT22.pdf](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/files/9485797/DHT22.pdf)
+
 
