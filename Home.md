@@ -34,4 +34,5 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 (Pendiente)
 ### Sensores Datasheet
 [555](https://www.ti.com/lit/ds/symlink/lm555.pdf)
+[DHT22 DataSheet](https://www.sigmaelectronica.net/manuals/DHT22.pdf)
 
