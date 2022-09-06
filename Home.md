@@ -37,5 +37,5 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 
 [DHT22 DataSheet](https://www.sigmaelectronica.net/manuals/DHT22.pdf)
 
-El sensor de luz utiliza una fotorresistencia y un modulo LM393 como comparador [Datasheet LM393](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo.git)
+El sensor de luz utiliza una fotorresistencia y un modulo LM393 como comparador [Datasheet LM393](https://pdf1.alldatasheet.com/datasheet-pdf/view/3068/MOTOROLA/LM393.html)
 
