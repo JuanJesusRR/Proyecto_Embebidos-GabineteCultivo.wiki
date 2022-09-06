@@ -39,3 +39,12 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 
 El sensor de luz utiliza una fotorresistencia y un modulo LM393 como comparador [Datasheet LM393](https://pdf1.alldatasheet.com/datasheet-pdf/view/3068/MOTOROLA/LM393.html)
 
+Datos sensor de nivel de agua
+Voltaje de funcionamiento: DC3-5V
+Corriente de funcionamiento: menos de 20mA
+Tipo de sensor: Analogico
+area de deteccion: 40 mm x 16 mm
+Proceso de produccion: FR4 de doble cara HASL
+Temperatura de funcionamiento: 10-30
+Humedad: 10% -90% sin condensacion
+Dimensiones del producto: 62 mm x 20 mm x 8 mm
