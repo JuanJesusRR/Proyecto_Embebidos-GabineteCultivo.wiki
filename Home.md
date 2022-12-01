@@ -31,7 +31,7 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 * Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
 
 ### Referencias
-[1] ESPRESSIF, "ESP32-WROOM-32". [Online] Disponible: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
-[2] OSEPP Electronics, "DHT11". [Online] Disponible: https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf¡
-[3] ONSEMI, "Low Offset Voltage Dual Comparators - LM393". [Online] Disponible: https://www.onsemi.com/pdf/datasheet/lm393-d.pdf
-[4] ELECFREAKS, "Ultrasonic Ranging Module HC - SR04". [Online] Disponible: https://www.electroschematics.com/wp-content/uploads/2013/07/HCSR04-datasheet-version-1.pdf
+* [1] ESPRESSIF, "ESP32-WROOM-32". [Online] Disponible: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
+* [2] OSEPP Electronics, "DHT11". [Online] Disponible: https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf¡
+* [3] ONSEMI, "Low Offset Voltage Dual Comparators - LM393". [Online] Disponible: https://www.onsemi.com/pdf/datasheet/lm393-d.pdf
+* [4] ELECFREAKS, "Ultrasonic Ranging Module HC - SR04". [Online] Disponible: https://www.electroschematics.com/wp-content/uploads/2013/07/HCSR04-datasheet-version-1.pdf
