@@ -29,7 +29,23 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 * Crear una base de datos con la información del estado actual de la planta y su histórico.
 * Permitir al usuario la configuración remota del gabinete.
 * Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
-
+## Prototipo general:
+## Montaje físico: 
+## Requerimientos funcionales:
+## Requerimientos no funcionales:
+## Proceso de Diseño
+## Diagrama de bloques del sistema:
+## Diagramas de flujo del sistema:
+## Subsistemas (Descripción)
+# Sensores :
+# Actuadores:
+## System On chip:
+## Tiempos de Activación de Sensores y Actuadores:
+## Circuitos:
+## Diseño de PCB:
+## Potencia:
+## Pruebas de periféricos (Individual):
+## Pruebas de integración:
 ### Referencias
 * [1] ESPRESSIF, "ESP32-WROOM-32". [Online] Disponible: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
 * [2] OSEPP Electronics, "DHT11". [Online] Disponible: https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf¡
