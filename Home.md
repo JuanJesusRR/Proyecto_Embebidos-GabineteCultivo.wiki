@@ -30,14 +30,8 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 * Permitir al usuario la configuración remota del gabinete.
 * Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
 
-## Medición de insumos
-(Pendiente)
-### Sensores Datasheet
-[555](https://www.ti.com/lit/ds/symlink/lm555.pdf)
-
-[DHT22 DataSheet](https://www.sigmaelectronica.net/manuals/DHT22.pdf)
-
-El sensor de luz utiliza una fotorresistencia y un modulo LM393 como comparador [Datasheet LM393](https://pdf1.alldatasheet.com/datasheet-pdf/view/3068/MOTOROLA/LM393.html)
-
-Datos sensor de nivel de agua en base transistor J3Y
-[J3Y](https://pdf1.alldatasheet.com/datasheet-pdf/view/33773/WINGS/S8050.html)
+### Referencias
+[1] ESPRESSIF, "ESP32-WROOM-32". [Online] Disponible: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
+[2] OSEPP Electronics, "DHT11". [Online] Disponible: https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf¡
+[3] ONSEMI, "Low Offset Voltage Dual Comparators - LM393". [Online] Disponible: https://www.onsemi.com/pdf/datasheet/lm393-d.pdf
+[4] ELECFREAKS, "Ultrasonic Ranging Module HC - SR04". [Online] Disponible: https://www.electroschematics.com/wp-content/uploads/2013/07/HCSR04-datasheet-version-1.pdf
