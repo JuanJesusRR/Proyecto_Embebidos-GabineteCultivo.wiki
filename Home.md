@@ -37,10 +37,9 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 ## Diagrama de bloques del sistema:
 ## Diagramas de flujo del sistema:
 ## Subsistemas (Descripción)
-## Sensores :
-## Actuadores:
+### Sensores:
+### Actuadores:
 ## System On chip:
-## Tiempos de Activación de Sensores y Actuadores:
 ## Circuitos:
 ## Diseño de PCB:
 ## Potencia:
