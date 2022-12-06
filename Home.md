@@ -36,6 +36,8 @@ En la siguiente imagen se muestra el primer boceto de la idea de prototipo
 A continuación se presenta la imagen del montaje del prototipo. 
 ![Prototipo del gabinete](https://drive.google.com/open?id=18pWRuXOvvmjb6-Z7ga37OEjl1s_wV0xj&usp=drive_copy)
 
+El prototipo esta compuesto por tres compartimentos, el primero es en donde va la planta con los ventiladores, un sensor de iluminacion, un sensor de humedad de la tierra y un sensor de humedad y temperatura del aire. El segundo compartimento es el tanque de agua, en donde esta la bomba que conecta por medio de una manguera el espacio donde esta la planta y tiene un sensor de ultrasonido para controlar el nivel de agua en el tanque. El tercer compartimento es en donde se encuentra alojada la placa, de esta sale el cableado de los diferentes dispositivos y tiene en su parte frontal la pantalla y botones. 
+
 
 
 ## Requerimientos funcionales: Sebastian
