@@ -34,7 +34,7 @@ Este prototipo esta pensado para una planta que no supere los 30cm de altura y 1
 En la siguiente imagen se muestra el primer boceto de la idea de prototipo
 
 A continuación se presenta la imagen del montaje del prototipo. 
-![Prototipo del gabinete](https://drive.google.com/file/d/18pWRuXOvvmjb6-Z7ga37OEjl1s_wV0xj/view?usp=share_link)
+![Prototipo del gabinete](https://drive.google.com/open?id=18pWRuXOvvmjb6-Z7ga37OEjl1s_wV0xj&usp=drive_copy)
 
 
 ## Requerimientos funcionales: Sebastian
