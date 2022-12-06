@@ -9,10 +9,10 @@ Desarrollar un sistema embebido que permita generar un ambiente controlado para 
 * Proporcionar al usuario una interfaz intuitiva que le permita interactuar con el dispositivo, teniendo la posibilidad de modificar su configuración y obtener datos de interés relacionados con el cultivo.
 * Propiciar una relación pedagógica entre el dispositivo y el usuario, dando información e indicaciones de interés relacionados con el proceso de cultivo.
 
-## Alcance
+## Alcance Sebastian
 Se espera que a partir de un prototipo desarrollado con la planta impatiens hawkeri (Guinea), se puedan expandir las funcionalidades del producto hacia varios tipos de plantas como ornamentales, medicinales y de consumo. 
 
-## Umbrales de trabajo
+## Umbrales de trabajo - Juan
 
 ### Sensores:
 * Medición de la humedad del aire, de la tierra y de la temperatura en el interior del gabinete.
@@ -29,22 +29,21 @@ Se espera que a partir de un prototipo desarrollado con la planta impatiens hawk
 * Crear una base de datos con la información del estado actual de la planta y su histórico.
 * Permitir al usuario la configuración remota del gabinete.
 * Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
-## Prototipo general:
-## Montaje físico: 
-## Requerimientos funcionales:
-## Requerimientos no funcionales:
-## Proceso de Diseño
-## Diagrama de bloques del sistema:
-## Diagramas de flujo del sistema:
-## Subsistemas (Descripción)
-### Sensores:
-### Actuadores:
-## System On chip:
-## Circuitos:
-## Diseño de PCB:
-## Potencia:
-## Pruebas de periféricos (Individual):
-## Pruebas de integración:
+## Prototipo general: Sebastian
+## Requerimientos funcionales: Sebastian
+## Requerimientos no funcionales: Sebastian
+## Proceso de Diseño Juan
+### Diagrama de bloques del sistema: Juan
+### Diagramas de flujo del sistema: Juan (Con ayuda de Sergio)
+### Subsistemas (Descripción) Juan
+#### Sensores: Juan
+#### Actuadores: Juan
+### System On chip: Sebastian
+### Circuitos: Sebastian
+### Diseño de PCB: Sebastian
+## Pruebas de periféricos (Individual): Juan
+## Pruebas de integración: Juan
+
 ### Referencias
 * [1] ESPRESSIF, "ESP32-WROOM-32". [Online] Disponible: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
 * [2] OSEPP Electronics, "DHT11". [Online] Disponible: https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf¡
