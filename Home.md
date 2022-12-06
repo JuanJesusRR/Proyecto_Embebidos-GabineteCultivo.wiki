@@ -9,8 +9,8 @@ Desarrollar un sistema embebido que permita generar un ambiente controlado para 
 * Proporcionar al usuario una interfaz intuitiva que le permita interactuar con el dispositivo, teniendo la posibilidad de modificar su configuración y obtener datos de interés relacionados con el cultivo.
 * Propiciar una relación pedagógica entre el dispositivo y el usuario, dando información e indicaciones de interés relacionados con el proceso de cultivo.
 
-## Alcance Sebastian
-Se espera que a partir de un prototipo desarrollado con la planta impatiens hawkeri (Guinea), se puedan expandir las funcionalidades del producto hacia varios tipos de plantas como ornamentales, medicinales y de consumo. 
+## Alcance Sebastian 
+Se espera el desarrollo del prototipo de un gabinete que permita modificar las condiciones del ambiente interno a las mas optimas para el buen cuidado de una planta impatiens hawkeri (Guinea), obteniendo cierto grado de control sobre variables como la humedad y temperatura del aire, humedad de la tierra y exposición a la luz solar y que se puedan expandir las funcionalidades del producto hacia varios tipos de plantas como ornamentales, medicinales y de consumo. 
 
 ## Umbrales de trabajo - Juan
 
