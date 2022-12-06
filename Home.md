@@ -30,6 +30,13 @@ Se espera el desarrollo del prototipo de un gabinete que permita modificar las c
 * Permitir al usuario la configuración remota del gabinete.
 * Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
 ## Prototipo general: Sebastian
+Este prototipo esta pensado para una planta que no supere los 30cm de altura y 15cm de ancho.  El gabinete permitirá tener un control de variables ambientales usando sensores de humedad del suelo, del aire y temperatura integrados con un subsistema de riego y ventilación. De manera adicional cuenta con una pantalla que permite visualizar el estado actual de las diferentes variables medidas y por medio de una serie de botones es posible configurar las condiciones deseadas por el usuario. 
+En la siguiente imagen se muestra el primer boceto de la idea de prototipo
+
+A continuación se presenta la imagen del montaje del prototipo. 
+![Prototipo del gabinete](https://drive.google.com/file/d/18pWRuXOvvmjb6-Z7ga37OEjl1s_wV0xj/view?usp=share_link)
+
+
 ## Requerimientos funcionales: Sebastian
 ## Requerimientos no funcionales: Sebastian
 ## Proceso de Diseño Juan
