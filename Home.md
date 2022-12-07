@@ -136,12 +136,22 @@ https://user-images.githubusercontent.com/43111878/206084425-af217718-ea56-4519-
 ## Pruebas de integración: 
 
 ### Prueba funcional pantalla + botones:
-Video explicativo - parte 1:
+Video explicativo - (parte 1):
 https://user-images.githubusercontent.com/43111878/206090736-430133c7-edfc-4131-9f8c-35ed4018795a.mp4
-
-Video explicativo - parte 2:
-
+Video explicativo - (parte 2):
 https://user-images.githubusercontent.com/43111878/206091568-6fb860b1-eb5d-4c0c-8591-f0cc0241a4e1.mp4
+
+### Prueba funcional - disminución de humedad ambiente con ventiladores:
+Video explicativo - (parte 1):
+https://user-images.githubusercontent.com/43111878/206093400-ece99ac9-abd5-4bbe-859b-e9259f564168.mp4
+
+Video explicativo - (parte 2):
+https://user-images.githubusercontent.com/43111878/206093523-562a5f42-86c3-4987-a009-1cfd61e1ea4a.mp4
+
+### Prueba funcional - aumento de humedad ambiente con humidificador:
+
+https://user-images.githubusercontent.com/43111878/206093847-47c4573e-2a80-4a3c-8259-c4933b566955.mp4
+
 
 
 
