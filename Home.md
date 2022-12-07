@@ -100,21 +100,35 @@ Con el esquematico terminado se procedió a la asignación de huellas y ruteo de
 ![PCB 3D](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%203D.png)
 
 ## Pruebas de periféricos (Individual): Juan
-### Prueba funcional del dht11 (Sensor de humedad y temperatura):
+### Sensores:
+#### Prueba funcional del dht11 (Sensor de humedad y temperatura):
 https://user-images.githubusercontent.com/43111878/206079865-4dac1eb2-cbb3-4e4b-9d40-6ef2776db6c3.mp4
 
-### Prueba funcional del hc-sr04 (Sensor ultrasonido):
+#### Prueba funcional del hc-sr04 (Sensor ultrasonido):
 https://user-images.githubusercontent.com/43111878/206082356-2fbd6e2c-d463-4aa7-9dde-67477f036140.mp4
 
-### Prueba funcional del lm393 (Sensor de humedad del suelo):
+#### Prueba funcional del lm393 (Sensor de humedad del suelo):
 https://user-images.githubusercontent.com/43111878/206082649-c87fcc0e-18b5-4aca-9fd0-0d322d1d7d6c.mp4
 
+#### Prueba funcional del ldr (Sensor de intensidad lumínica):
+https://user-images.githubusercontent.com/43111878/206083331-97f3d0c1-c2b6-47ed-a65b-6e6d94b7f8e9.mp4
 
-### Prueba funcional del ldr (Sensor de intensidad lumínica):
+### Actuadores:
+#### Prueba funcional bomba de agua:
+https://user-images.githubusercontent.com/43111878/206084342-e25af1a5-c708-40f9-8929-79b59a0cac27.mp4
 
+#### Prueba funcional ventilador 1:
+https://user-images.githubusercontent.com/43111878/206084374-bdc90690-bdf9-47d1-ade0-df1a333331f8.mp4
+
+#### Prueba funcional ventilador 2:
+https://user-images.githubusercontent.com/43111878/206084395-8c4e548f-3936-4dd7-aa6c-3b775ce17b77.mp4
+
+#### Prueba funcional humidificador:
+https://user-images.githubusercontent.com/43111878/206084425-af217718-ea56-4519-bcc7-1ab8f3faac04.mp4
 
 
 ## Pruebas de integración: Juan
+
 
 ### Referencias
 * [1] ESPRESSIF, "ESP32-WROOM-32". [Online] Disponible: https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
