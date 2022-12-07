@@ -115,10 +115,18 @@ Su función principal será medir la distancia entre el sensor y el agua permiti
 - Tiempo mínimo de espera entre una medida y el inicio de otra 20ms (recomendable 50ms)
 ##### LDR (Sensor de Luz): 
 ###### ¿Cómo funciona?
+Fotoresistencia LDR Fotocelda 7mm, es una resistencia que disminuye su valor al aumentar la intensidad de la luz que incide sobre ella. Dentro de la aplicaciones más populares para este sensor de luz tenemos: Sistemas de iluminación de acuarios o reservas de animales, sistemas de alumbrado, medidor de luz para flash, radio despertador, sistema de señalización en carretera, entre otros [6].
 ###### Especificaciones técnicas:
+- Voltaje de Operación Máximo: 150V
+- Potencia Máxima: 100mW
+- Pico Espectral: 550nm
+- Resistencia a 10 Lux: 10KΩ
+- Resistencia en Oscuridad Máxima: 1MΩ
+- Tiempo de Respuesta: 30ms (milisegundos)
 
 #####  Sensor humedad del suelo (LM393): 
-###### ¿Cómo funciona? Este módulo Sensor de Humedad del suelo Resistivo Higrómetro, está pensado para el control de humedad del suelo o tierra de plantas. Las puntas del sensor están tratadas para resistir mejor la oxidación y alargar su vida útil. Consiste en una sonda con dos terminales separados adecuadamente y un módulo que contiene un integrado comparador LM393 muy estable, un led de encendido y otro de activación de salida digital. Ideal para producir un dispositivo de riego automático, para que así las plantas en su jardín no tengan a personas administrándolas. Además, cuenta con sensibilidad ajustable por medio del potenciómetro [5].
+###### ¿Cómo funciona?
+ Este módulo Sensor de Humedad del suelo Resistivo Higrómetro, está pensado para el control de humedad del suelo o tierra de plantas. Las puntas del sensor están tratadas para resistir mejor la oxidación y alargar su vida útil. Consiste en una sonda con dos terminales separados adecuadamente y un módulo que contiene un integrado comparador LM393 muy estable, un led de encendido y otro de activación de salida digital. Ideal para producir un dispositivo de riego automático, para que así las plantas en su jardín no tengan a personas administrándolas. Además, cuenta con sensibilidad ajustable por medio del potenciómetro [5].
 ###### Especificaciones técnicas:
 - Modelo: Sensor de Humedad del Suelo (Tierra) Resistivo
 - Voltaje de Alimentación DC (VCC): 3.3V ~ 5V
@@ -233,3 +241,4 @@ https://user-images.githubusercontent.com/43111878/206095766-de0ba27a-a41f-49f6-
 * [3] ONSEMI, "Low Offset Voltage Dual Comparators - LM393". [Online] Disponible: https://www.onsemi.com/pdf/datasheet/lm393-d.pdf
 * [4] ELECFREAKS, "Ultrasonic Ranging Module HC - SR04". [Online] Disponible: https://www.electroschematics.com/wp-content/uploads/2013/07/HCSR04-datasheet-version-1.pdf
 * [5] Ferretrónica, "Modulo Sensor de Humedad del suelo Resistivo Higrometro". [Online] Disponible: https://ferretronica.com/products/modulo-sensor-de-humedad-del-suelo-resistivo-higrometro?variant=27942235406429&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr--lcNwvRxcVRxr2tQ2NvK12vXr9f7Y20zsXziXKhZf0gerRcjHxMMIaAgyZEALw_wcB
+* [6] Ferretrónica, "Fotoresistencia LDR Fotocelda 7mm". [Online] Disponible: https://ferretronica.com/products/fotoresistencia-ldr-fotocelda-7mm?_pos=1&_sid=3b12e0400&_ss=r
