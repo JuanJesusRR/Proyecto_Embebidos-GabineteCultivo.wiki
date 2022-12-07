@@ -30,7 +30,7 @@ Inicialmente se plantea que el sistema pueda lograr los siguientes umbrales de t
 
 ### Interfaz de usuario: 
 * Permitir al usuario la configuración local del gabinete para diferentes tipos de planta.
-* Permitir al usuario el monitoreo de distintas variables como la humedad de ambiente, la temperatura y la humedad del suelo.
+* Permitir al usuario el monitoreo de distintas variables como la humedad de ambiente, del suelo y la temperatura.
 * Permitir al usuario la visualización de alertas sobre nivel de agua del tanque y el nivel de radiación solar.
  
 ## Prototipo general: 
