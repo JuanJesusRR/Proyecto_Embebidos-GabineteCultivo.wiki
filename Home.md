@@ -51,7 +51,7 @@ El prototipo esta compuesto por tres compartimentos, el primero es en donde va l
 ![Partes del prototipo 2](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/Prototipo%202.jpg)
 ![Partes del prototipo 3](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/Prototipo%203.jpg)
 
-## Requerimientos funcionales: Sebastian
+## Requerimientos funcionales:
 
 El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos funcionales:
 
@@ -70,6 +70,9 @@ De igual forma, el sistema debe cumplir los siguientes requerimientos no funcion
 * Funcionar correctamente estando conectado en la red eléctrica colombiana.
 
 ## Proceso de Diseño
+En primer lugar se planteó un primer acercamiento a una estructura física que respondiera con los requerimientos técnicos el problema, tal cual se observa en la siguiente imagen:
+![Captura](https://user-images.githubusercontent.com/43111878/206108753-005051ae-b697-43f4-990e-729253dc784a.PNG)
+Posteriormente se fueron definiendo ideas cada vez mas puntuales, apoyándonos en los siguientes diagramas de bloques y flujo del sistema, que luego permitieron construir a través del diseño de PCB's, una solución práctica del problema. 
 ### Diagrama de bloques del sistema:
 ![Proyecto Embebidos-Diagrama de Bloques drawio](https://user-images.githubusercontent.com/43111878/206095913-e17599f7-1485-4163-8c89-4949745cb46b.png)
 
