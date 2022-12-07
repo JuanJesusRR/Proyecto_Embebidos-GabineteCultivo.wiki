@@ -29,14 +29,20 @@ Se espera el desarrollo del prototipo de un gabinete que permita modificar las c
 * Crear una base de datos con la información del estado actual de la planta y su histórico.
 * Permitir al usuario la configuración remota del gabinete.
 * Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
-## Prototipo general: Sebastian
+## Prototipo general: 
+Video explicativo (parte-1) del sistema general: 
+https://user-images.githubusercontent.com/43111878/206087564-b2cf9b3a-3ebe-4e36-bb97-243ddab0cca1.mp4
+
+Video explicativo (parte-2) del sistema general: 
+https://user-images.githubusercontent.com/43111878/206089193-9be19d76-d4c8-4a51-a39f-7558be5790c3.mp4
+
 Este prototipo esta pensado para una planta que no supere los 30cm de altura y 15cm de ancho.  El gabinete permitirá tener un control de variables ambientales usando sensores de humedad del suelo, del aire y temperatura integrados con un subsistema de riego y ventilación. De manera adicional cuenta con una pantalla que permite visualizar el estado actual de las diferentes variables medidas y por medio de una serie de botones es posible configurar las condiciones deseadas por el usuario. 
 En la siguiente imagen se muestra el primer boceto de la idea de prototipo
 
 A continuación se presenta la imagen del montaje del prototipo. 
 ![Prototipo del gabinete](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/prototipo%20general.jpeg)
 
-El prototipo esta compuesto por tres compartimentos, el primero es en donde va la planta con los ventiladores, un sensor de iluminacion, un sensor de humedad de la tierra y un sensor de humedad y temperatura del aire. El segundo compartimento es el tanque de agua, en donde esta la bomba que conecta por medio de una manguera el espacio donde esta la planta y tiene un sensor de ultrasonido para controlar el nivel de agua en el tanque. El tercer compartimento es en donde se encuentra alojada la placa, de esta sale el cableado de los diferentes dispositivos y tiene en su parte frontal la pantalla y botones. 
+El prototipo esta compuesto por tres compartimentos, el primero es en donde va la planta con los ventiladores, un sensor de iluminación, un sensor de humedad de la tierra y un sensor de humedad y temperatura del aire. El segundo compartimento es el tanque de agua, en donde esta la bomba que conecta por medio de una manguera el espacio donde esta la planta y tiene un sensor de ultrasonido para controlar el nivel de agua en el tanque. El tercer compartimento es en donde se encuentra alojada la placa, de esta sale el cableado de los diferentes dispositivos y tiene en su parte frontal la pantalla y botones. 
 ![Partes del prototipo 1](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/Prototipo%201.jpg)
 ![Partes del prototipo 2](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/Prototipo%202.jpg)
 ![Partes del prototipo 3](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/Prototipo%203.jpg)
@@ -127,7 +133,16 @@ https://user-images.githubusercontent.com/43111878/206084395-8c4e548f-3936-4dd7-
 https://user-images.githubusercontent.com/43111878/206084425-af217718-ea56-4519-bcc7-1ab8f3faac04.mp4
 
 
-## Pruebas de integración: Juan
+## Pruebas de integración: 
+
+### Prueba funcional pantalla + botones:
+Video explicativo - parte 1:
+https://user-images.githubusercontent.com/43111878/206090736-430133c7-edfc-4131-9f8c-35ed4018795a.mp4
+
+Video explicativo - parte 2:
+
+https://user-images.githubusercontent.com/43111878/206091568-6fb860b1-eb5d-4c0c-8591-f0cc0241a4e1.mp4
+
 
 
 ### Referencias
