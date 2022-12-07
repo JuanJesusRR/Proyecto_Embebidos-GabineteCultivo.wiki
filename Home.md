@@ -87,7 +87,7 @@ En el subcircuito de los actuadores se muestra que tanto ventiladores como la bo
 
 ![Imagen del esquematico actuadores](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20actuadroes.png)
 
-En algunas imágenes presentadas anteriormente se ve un subcircuito llamado convertidor, este es un convertidor de nivel lógico que funciona a base de la configuración de transistores mosfet mostrada en la siguiente imagen, fue necesario para poder comunicar algunos de los dispositivos que funcionaban a 5V con la esp32 que funciona a 3.3v. 
+En algunas imágenes presentadas anteriormente se ve un subcircuito llamado conversor, este es un convertidor de nivel lógico que funciona a base de la configuración de transistores mosfet mostrada en la siguiente imagen, fue necesario para poder comunicar algunos de los dispositivos que funcionaban a 5V con la esp32 que funciona a 3.3v. 
 
 ![Imagen del esquematico convertidor](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20convertidores.png)
 
