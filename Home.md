@@ -93,7 +93,12 @@ En algunas imágenes presentadas anteriormente se ve un subcircuito llamado conv
 
 ### Diseño de PCB: Sebastian
 ## Pruebas de periféricos (Individual): Juan
-### Prueba funcional del dht11 (Sensor de humedad y temperatura):
+### Prueba funcional del dht11 (Sensor 
+
+https://user-images.githubusercontent.com/43111878/206079865-4dac1eb2-cbb3-4e4b-9d40-6ef2776db6c3.mp4
+
+de humedad y temperatura):
+
 ### Prueba funcional del hc-sr04 (Sensor ultrasonido):
 ### Prueba funcional del lm393 (Sensor de humedad del suelo):
 ### Prueba funcional del ldr (Sensor de intensidad lumínica):
