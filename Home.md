@@ -104,18 +104,14 @@ Con el esquematico terminado se procedió a la asignación de huellas y ruteo de
 https://user-images.githubusercontent.com/43111878/206079865-4dac1eb2-cbb3-4e4b-9d40-6ef2776db6c3.mp4
 
 ### Prueba funcional del hc-sr04 (Sensor ultrasonido):
-
 https://user-images.githubusercontent.com/43111878/206082356-2fbd6e2c-d463-4aa7-9dde-67477f036140.mp4
 
-
 ### Prueba funcional del lm393 (Sensor de humedad del suelo):
-
-Uploading HumedadSuelo_pruebafuncional.mp4…
+https://user-images.githubusercontent.com/43111878/206082649-c87fcc0e-18b5-4aca-9fd0-0d322d1d7d6c.mp4
 
 
 ### Prueba funcional del ldr (Sensor de intensidad lumínica):
 
-Uploading ldr_pruebafuncional.mp4…
 
 
 ## Pruebas de integración: Juan
