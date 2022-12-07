@@ -70,7 +70,8 @@ De igual forma, el sistema debe cumplir los siguientes requerimientos no funcion
 ![Proyecto Embebidos-Diagrama de Bloques drawio](https://user-images.githubusercontent.com/43111878/206095913-e17599f7-1485-4163-8c89-4949745cb46b.png)
 
 ### Diagramas de flujo del sistema: 
-![Proyecto Embebidos-Diagrama de Flujo drawio](https://user-images.githubusercontent.com/43111878/206095940-64dcc41c-39c9-414f-a275-7d7414b4da90.png)
+![Proyecto Embebidos-Diagrama de Flujo drawio (1)](https://user-images.githubusercontent.com/43111878/206096352-a717f251-c144-4210-8f94-f45c08af8d85.png)
+
 
 ### Subsistemas (Descripción) Juan
 #### Sensores: Juan
@@ -164,13 +165,9 @@ https://user-images.githubusercontent.com/43111878/206094659-9b60d358-ceb5-4eba-
 
 ### Prueba funcional - integración de sensor de humedad suelo con bomba de agua:
 Video explicativo - (parte 1):
-
 https://user-images.githubusercontent.com/43111878/206095347-faa51217-9ecd-490a-bb51-63a0009b9038.mp4
 
-
-
 Video explicativo - (parte 2):
-
 https://user-images.githubusercontent.com/43111878/206095766-de0ba27a-a41f-49f6-8152-03e195f5fbc2.mp4
 
 
