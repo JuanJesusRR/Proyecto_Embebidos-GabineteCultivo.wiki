@@ -57,7 +57,7 @@ El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos f
 * Comunicarse con el usuario por medio de una interfaz intuitiva que le permita interactuar con el dispositivo y modificar su configuración.
 * Controlar las condiciones de la planta por medio del sistema de riego automático y el sistema de ventilación. 
 
-## Requerimientos no funcionales: Sebastian
+## Requerimientos no funcionales:
 
 De igual forma, el sistema debe cumplir los siguientes requerimientos no funcionales:
 
@@ -65,14 +65,20 @@ De igual forma, el sistema debe cumplir los siguientes requerimientos no funcion
 * Ser claro e intuitivo en cuanto al uso del dispositivo.
 * Funcionar correctamente estando conectado en la red eléctrica colombiana.
 
-## Proceso de Diseño Juan
-### Diagrama de bloques del sistema: Juan
-### Diagramas de flujo del sistema: Juan (Con ayuda de Sergio)
+## Proceso de Diseño
+### Diagrama de bloques del sistema:
+![Proyecto Embebidos-Diagrama de Bloques drawio](https://user-images.githubusercontent.com/43111878/206095913-e17599f7-1485-4163-8c89-4949745cb46b.png)
+
+### Diagramas de flujo del sistema: 
+![Proyecto Embebidos-Diagrama de Flujo drawio](https://user-images.githubusercontent.com/43111878/206095940-64dcc41c-39c9-414f-a275-7d7414b4da90.png)
+
 ### Subsistemas (Descripción) Juan
 #### Sensores: Juan
 #### Actuadores: Juan
-### System On chip: Sebastian
-### Circuitos: Sebastian
+### System On chip:
+![Proyecto Embebidos-SOC drawio](https://user-images.githubusercontent.com/43111878/206095988-792946c7-930e-4a38-92ec-c0f6c764edf0.png)
+
+### Circuitos: 
 La elaboración del esquemático en Kicad se puede ver en la siguiente imagen, en la cual al lado izquierdo se muestran las conexiones del programador, la pantalla, el modulo de los botones y pines que quedaron libres para algún propósito de ser necesario. En la parte central se evidencia el subcircuito de las conexiones a los pines de la ESP32 y conexiones de alertas que fueron descartadas posteriormente al momento de realizar las pruebas físicas. Por ultimo, en el lado derecho se presentan tres subcircuitos correspondientes al esquema de alimentación de la tarjeta, sensores y actuadores. 
 
 ![Imagen del esquematico general](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20general.png)
@@ -138,6 +144,7 @@ https://user-images.githubusercontent.com/43111878/206084425-af217718-ea56-4519-
 ### Prueba funcional pantalla + botones:
 Video explicativo - (parte 1):
 https://user-images.githubusercontent.com/43111878/206090736-430133c7-edfc-4131-9f8c-35ed4018795a.mp4
+
 Video explicativo - (parte 2):
 https://user-images.githubusercontent.com/43111878/206091568-6fb860b1-eb5d-4c0c-8591-f0cc0241a4e1.mp4
 
@@ -149,9 +156,22 @@ Video explicativo - (parte 2):
 https://user-images.githubusercontent.com/43111878/206093523-562a5f42-86c3-4987-a009-1cfd61e1ea4a.mp4
 
 ### Prueba funcional - aumento de humedad ambiente con humidificador:
-
 https://user-images.githubusercontent.com/43111878/206093847-47c4573e-2a80-4a3c-8259-c4933b566955.mp4
 
+### Prueba funcional - aumento y disminución de humedad ambiente con humidificador y ventiladores:
+
+https://user-images.githubusercontent.com/43111878/206094659-9b60d358-ceb5-4eba-835f-502a7afb1998.mp4
+
+### Prueba funcional - integración de sensor de humedad suelo con bomba de agua:
+Video explicativo - (parte 1):
+
+https://user-images.githubusercontent.com/43111878/206095347-faa51217-9ecd-490a-bb51-63a0009b9038.mp4
+
+
+
+Video explicativo - (parte 2):
+
+https://user-images.githubusercontent.com/43111878/206095766-de0ba27a-a41f-49f6-8152-03e195f5fbc2.mp4
 
 
 
