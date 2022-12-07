@@ -45,19 +45,19 @@ El prototipo esta compuesto por tres compartimentos, el primero es en donde va l
 
 El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos funcionales:
 
-*Medir y controlar variables ambientales como humedad del suelo, humedad del aire, temperatura del aire e iluminación para diferentes.
-*Medir y brindar información al usuario del estado de las variables de iluminación y nivel de agua en el tanque. 
-*Permitir el uso de configuraciones diferenciadas para distintas plantas y sus necesidades.
-*Comunicarse con el usuario por medio de una interfaz intuitiva que le permita interactuar con el dispositivo y modificar su configuración.
-*Controlar las condiciones de la planta por medio del sistema de riego automático y el sistema de ventilación. 
+* Medir y controlar variables ambientales como humedad del suelo, humedad del aire, temperatura del aire e iluminación para diferentes.
+* Medir y brindar información al usuario del estado de las variables de iluminación y nivel de agua en el tanque. 
+* Permitir el uso de configuraciones diferenciadas para distintas plantas y sus necesidades.
+* Comunicarse con el usuario por medio de una interfaz intuitiva que le permita interactuar con el dispositivo y modificar su configuración.
+* Controlar las condiciones de la planta por medio del sistema de riego automático y el sistema de ventilación. 
 
 ## Requerimientos no funcionales: Sebastian
 
 De igual forma, el sistema debe cumplir los siguientes requerimientos no funcionales:
 
-*Cumplir las regulaciones y parámetros de seguridad establecidos.
-*Ser claro e intuitivo en cuanto al uso del dispositivo.
-*Funcionar correctamente estando conectado en la red eléctrica colombiana.
+* Cumplir las regulaciones y parámetros de seguridad establecidos.
+* Ser claro e intuitivo en cuanto al uso del dispositivo.
+* Funcionar correctamente estando conectado en la red eléctrica colombiana.
 
 ## Proceso de Diseño Juan
 ### Diagrama de bloques del sistema: Juan
