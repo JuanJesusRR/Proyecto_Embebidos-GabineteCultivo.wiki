@@ -92,6 +92,13 @@ En algunas imágenes presentadas anteriormente se ve un subcircuito llamado conv
 ![Imagen del esquematico convertidor](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20convertidores.png)
 
 ### Diseño de PCB: Sebastian
+
+Con el esquematico terminado se procedió a la asignación de huellas y ruteo de la PCB. En las siguientes imágenes se puede apreciar el ruteo de la cara superior el color rojo y de la inferior en color azul, ademas del modelo 3D de la placa. Partiendo del lado derecho, en el borde de la PCB se encuentra el conector de alimentación y los conectores de del modulo de botones, LDR, bomba de agua y las alarmas propuestas inicialmente. En el borde inferior están los conectores del sensor de ultra sonido y los ventiladores. En el borde del lado derecho se encuentran los conectores del sensor de temperatura DHT11, la pantalla y los pines que quedaron libres. 
+
+![PCB roja](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%20roja.png)
+![PCB azul](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%20azul.png)
+![PCB 3D](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%203D.png)
+
 ## Pruebas de periféricos (Individual): Juan
 ### Prueba funcional del dht11 (Sensor 
 
