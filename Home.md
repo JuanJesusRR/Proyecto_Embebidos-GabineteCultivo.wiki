@@ -12,23 +12,27 @@ Desarrollar un sistema embebido que permita generar un ambiente controlado para 
 ## Alcance
 Se espera el desarrollo del prototipo de un gabinete que permita modificar las condiciones del ambiente interno a las mas optimas para el buen cuidado de una planta impatiens hawkeri (Guinea), obteniendo cierto grado de control sobre variables como la humedad y temperatura del aire, humedad de la tierra y exposición a la luz solar y que se puedan expandir las funcionalidades del producto hacia varios tipos de plantas como ornamentales, medicinales y de consumo. 
 
-## Umbrales de trabajo - Juan
+## Umbrales de trabajo
+Inicialmente se plantea que el sistema pueda lograr los siguientes umbrales de trabajo a través de los diferentes periféricos que lo compondrán.
 
 ### Sensores:
-* Medición de la humedad del aire, de la tierra y de la temperatura en el interior del gabinete.
-* Medición de la radiación solar en el gabinete.
+* Medición de la humedad del ambiente en el interior del gabinete.
+* Medición de la temperatura en el interior del gabinete.
+* Medición de la humedad de la tierra en el interior del gabinete.
+* Medición de la radiación solar sobre el gabinete.
 * Medición del nivel de agua en el tanque de suministro.
 
 ### Actuadores: 
 * Control de la humedad del aire a través de un atomizador de agua y un sistema de ventilación.
-* Control de la humedad del suelo a través de un sistema de riego por goteo.
-* Control de temperatura en el gabinete a través de un sistema de calefacción y uno de ventilación.
+* Control de la humedad del suelo a través de un sistema de riego.
+* Control de temperatura en el gabinete a través de un sistema de ventilación.
 * Regulación de la radiación solar sobre el cultivo a través de un sistema de alertas conectado a la interfaz de usuario.
 
 ### Interfaz de usuario: 
-* Crear una base de datos con la información del estado actual de la planta y su histórico.
-* Permitir al usuario la configuración remota del gabinete.
-* Proporcionar al usuario información didáctica correspondiente al cultivo de diferentes plantas de acuerdo a sus necesidades. 
+* Permitir al usuario la configuración local del gabinete para diferentes tipos de planta.
+* Permitir al usuario el monitoreo de distintas variables como la humedad de ambiente, la temperatura y la humedad del suelo.
+* Permitir al usuario la visualización de alertas sobre nivel de agua del tanque y el nivel de radiación solar.
+ 
 ## Prototipo general: 
 Video explicativo (parte-1) del sistema general: 
 https://user-images.githubusercontent.com/43111878/206087564-b2cf9b3a-3ebe-4e36-bb97-243ddab0cca1.mp4
