@@ -136,10 +136,65 @@ Fotoresistencia LDR Fotocelda 7mm, es una resistencia que disminuye su valor al 
 - D0: Salida digital; este módulo permite ajustar cuándo el nivel lógico en esta salida pasa de bajo a alto mediante el potenciómetro.
 
 #### Actuadores: 
-#### Pantalla +  Botones:
+#####  Ventilador - 5V: 
+###### ¿Cómo funciona?
+Ventilador 5V, 50mm x 50mm x 10mm [8].
+###### Especificaciones técnicas:
+- Voltaje de funcionamiento: 5V
+- Corriente nominal: 0.18A
+- Dimensiones: 50mm x 50mm x 10mm
+- Velocidad: 4500RPM
+- Flujo de aire: 9.5CFM
+- Nivel de ruido: 24dB
+- Conector: Dupont
+- Longitud del cable: 20cm
+- Vida útil: 35000H
+- Peso neto: 18g
+
+#####  Bomba de agua - 5V: 
+###### ¿Cómo funciona?
+Es una de las bombas de agua sumergibles más pequeñas del mercado. Ideal para prototipos. Motobomba 5V [9]
+###### Especificaciones técnicas:
+- Voltaje de operación DC: 2.5V - 6V
+- Flujo volumétrico: 80-120 L/h
+- Elevación máxima: 40 - 110 cm
+- Tamaño de salida: 7.5 mm
+- Tamaño de entrada: 5 mm
+- Longitud de cable: Aprox. 45 mm 
+- Material: plástico
+
+#####  Humidificador DONGKER: 
+###### ¿Cómo funciona?
+Es un humidificador micro USB de 108 KHz y 20 mm con controlador. Mantendrá el trabajo después de encendido [7].
+###### Pasos de uso: 
+Distinguir la parte delantera y trasera del atomizador. La parte delantera tiene anillo de cerámica piezoeléctrica blanca y almohadillas. Coloca el atomizador en la superficie del agua y no se puede colocar en agua. Superficie de agua de contacto en la parte trasera. Proporciona fuente de alimentación Micro USB. 
+###### Especificaciones técnicas:
+-Características: viene con un controlador, trabajo de gatillo de encendido, oscilador de alta frecuencia de 108 KHz, apertura de nivel de micrones, superficie acristalada de lámina atomizada
+- Voltaje de trabajo: DC 4.5 V ~ 5.0 V
+- Temperatura de trabajo: 0 ℃ ~ 85 ℃
+- Humedad de trabajo: 10 % ~ 90 % RH
+
+#### Otros: 
+##### Botones:
+###### ¿Cómo funciona?
+Modulo de 5 teclas analógico, cada tecla tiene una tensión diferente, compatibles con Arduino. Modelo: WAN103081670 [10]
+###### Especificaciones técnicas:
+- 5 teclas en un solo puerto analógico.
+- Cada botón tiene una tensión diferente.
+- Compatible con Arduino 
+- Módulos de 5 y 3.3V volts con pines de I/O.
+
+##### Pantalla OLED:
+###### ¿Cómo funciona?
+Sin luz de fondo, la unidad de visualización puede ser auto-luminoso de alta resolución: 128 x 64 Ángulo de visión:> 160 ° es compatible con muchos chip de control: totalmente compatible con Arduino, 51, serie MSP430, STM32 / 2, chip de RSE, etc. baja Ultra-consumo de energía: 0.08W pantalla iluminada, 0.06W normal de visualización a pantalla completa de los caracteres chinos de apoyo ancha del voltaje: sin cualquier modificación. [11]
+###### Especificaciones técnicas:
+- Apoya directamente 3V ~ 5V DC 
+- Temperatura de trabajo: -30 ° C ~ 70 ° C 
+- Módulo de volumen (generoso): 27,0 x 27,0 x 4,1 mm 
+- Ocupación mínima en exhibición puerto IO Tierra: la comunicación IIC / I2C, siempre y cuando la dos puertos IO serán capaces de conducir (tambien SPI)
 
 ### System On chip:
-En el siguiente diagrama se enumera el hardware que fué útil y justico la escogencia de la SP32, como unidad central de procesamiento en el sistema.
+En el siguiente diagrama se enumera el hardware que fué útil y justicó la escogencia de la SP32, como unidad central de procesamiento en el sistema.
 ![Proyecto Embebidos-SOC drawio](https://user-images.githubusercontent.com/43111878/206095988-792946c7-930e-4a38-92ec-c0f6c764edf0.png)
 
 ### Circuitos: 
@@ -175,7 +230,8 @@ Con el esquemático terminado se procedió a la asignación de huellas y ruteo d
 ![PCB azul](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%20azul.png)
 ![PCB 3D](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%203D.png)
 
-## Pruebas de periféricos (Individual): Juan
+## Pruebas de periféricos (Individual): 
+En esta sección se presentan los videos referentes a las diferentes pruebas individuales hechas a cada uno de los periféricos del sistema.
 ### Sensores:
 #### Prueba funcional del dht11 (Sensor de humedad y temperatura):
 https://user-images.githubusercontent.com/43111878/206079865-4dac1eb2-cbb3-4e4b-9d40-6ef2776db6c3.mp4
@@ -204,7 +260,7 @@ https://user-images.githubusercontent.com/43111878/206084425-af217718-ea56-4519-
 
 
 ## Pruebas de integración: 
-
+En esta sección se presentan los videos referentes a las diferentes pruebas de integración hechas entre los periféricos del sistema.
 ### Prueba funcional pantalla + botones:
 Video explicativo - (parte 1):
 https://user-images.githubusercontent.com/43111878/206090736-430133c7-edfc-4131-9f8c-35ed4018795a.mp4
@@ -242,3 +298,8 @@ https://user-images.githubusercontent.com/43111878/206095766-de0ba27a-a41f-49f6-
 * [4] ELECFREAKS, "Ultrasonic Ranging Module HC - SR04". [Online] Disponible: https://www.electroschematics.com/wp-content/uploads/2013/07/HCSR04-datasheet-version-1.pdf
 * [5] Ferretrónica, "Modulo Sensor de Humedad del suelo Resistivo Higrometro". [Online] Disponible: https://ferretronica.com/products/modulo-sensor-de-humedad-del-suelo-resistivo-higrometro?variant=27942235406429&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr--lcNwvRxcVRxr2tQ2NvK12vXr9f7Y20zsXziXKhZf0gerRcjHxMMIaAgyZEALw_wcB
 * [6] Ferretrónica, "Fotoresistencia LDR Fotocelda 7mm". [Online] Disponible: https://ferretronica.com/products/fotoresistencia-ldr-fotocelda-7mm?_pos=1&_sid=3b12e0400&_ss=r
+* [7] DONGKER, "Módulo humidificador micro USB de 20 mm". [Online] Disponible: https://www.amazon.com.mx/humidificador-controlador-Ultras%C3%B3nico-Atomizador-atomizaci%C3%B3n/dp/B08MWDBRGS
+* [8] DIDACTICA ELECTRÓNICA, "VENT-50X50X10". [Online] Disponible: https://www.didacticaselectronicas.com/index.php/elementos-electromecanicos/ventiladores/ventiladores-5v/ventilador-5v,-0-18a-50x50x10mm-ventiladores-fan-detail
+* [9] FERRETRÓNICA, "Mini Bomba de Agua Sumergible 5VDC". [Online] Disponible: https://ferretronica.com/products/mini-bomba-de-agua-sumergible-5vdc?variant=12153111150685&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic
+* [10] MACTRONICA, "MODULO JOYSTICK CONTROL 5 BOTONES". [Online] Disponible: https://www.mactronica.com.co/modulo-control-5-botones-arduino
+* [11] MACTRONICA, "PANTALLA OLED 128X64 0,96 PULGADAS". [Online] Disponible: https://www.mactronica.com.co/lcd-oled-128x64-096-pulgadas
