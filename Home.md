@@ -67,6 +67,30 @@ De igual forma, el sistema debe cumplir los siguientes requerimientos no funcion
 #### Actuadores: Juan
 ### System On chip: Sebastian
 ### Circuitos: Sebastian
+La elaboración del esquemático en Kicad se puede ver en la siguiente imagen, en la cual al lado izquierdo se muestran las conexiones del programador, la pantalla, el modulo de los botones y pines que quedaron libres para algún propósito de ser necesario. En la parte central se evidencia el subcircuito de las conexiones a los pines de la ESP32 y conexiones de alertas que fueron descartadas posteriormente al momento de realizar las pruebas físicas. Por ultimo, en el lado derecho se presentan tres subcircuitos correspondientes al esquema de alimentación de la tarjeta, sensores y actuadores. 
+
+![Imagen del esquematico general](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20general.png)
+
+Se presenta es esquematico de la esp32 como la recomienda el fabricante. 
+
+![Imagen del esquematico esp32](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20esp32.png)
+
+Para la alimentación se requirió de un LDO de 5 a 3.3 voltios para poder alimentar la esp32.
+
+![Imagen del esquematico alimentacion](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20LDO.png)
+
+En la parte izquierda de la siguiente imagen se presenta el subcircuito correspondiente a los sensores en donde se muestran los conectores para cada uno, y en la parte derecha esta el subcircuito para el sensor de iluminación que consta de un circuito comparador con una LDR. 
+
+![imagen esquematico sensores](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20sensores.jpg)
+
+En el subcircuito de los actuadores se muestra que tanto ventiladores como la bomba y el humidificador son controlador por activación de mosfet. 
+
+![Imagen del esquematico actuadores](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20actuadroes.png)
+
+En algunas imágenes presentadas anteriormente se ve un subcircuito llamado convertidor, este es un convertidor de nivel lógico que funciona a base de la configuración de transistores mosfet mostrada en la siguiente imagen, fue necesario para poder comunicar algunos de los dispositivos que funcionaban a 5V con la esp32 que funciona a 3.3v. 
+
+![Imagen del esquematico convertidor](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20convertidores.png)
+
 ### Diseño de PCB: Sebastian
 ## Pruebas de periféricos (Individual): Juan
 ## Pruebas de integración: Juan
