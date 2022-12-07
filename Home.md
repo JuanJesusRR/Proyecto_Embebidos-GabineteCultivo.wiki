@@ -74,9 +74,11 @@ En primer lugar se planteó un primer acercamiento a una estructura física que 
 ![Captura](https://user-images.githubusercontent.com/43111878/206108753-005051ae-b697-43f4-990e-729253dc784a.PNG)
 Posteriormente se fueron definiendo ideas cada vez mas puntuales, apoyándonos en los siguientes diagramas de bloques y flujo del sistema, que luego permitieron construir a través del diseño de PCB's, una solución práctica del problema. 
 ### Diagrama de bloques del sistema:
+En el siguiente diagrama de bloques se presenta de forma general el funcionamiento del sistema, con sus respectivas particularidades y limitaciones.
 ![Proyecto Embebidos-Diagrama de Bloques drawio](https://user-images.githubusercontent.com/43111878/206095913-e17599f7-1485-4163-8c89-4949745cb46b.png)
 
-### Diagramas de flujo del sistema: 
+### Diagramas de flujo del sistema:  
+En el siguiente diagrama de flujos se presenta de forma general el paso a paso en el funcionamiento del sistema desde que el usuario lo inicia, hasta las acciones de control que tiene lugar en el gabinet.
 ![Proyecto Embebidos-Diagrama de Flujo drawio (1)](https://user-images.githubusercontent.com/43111878/206096352-a717f251-c144-4210-8f94-f45c08af8d85.png)
 
 
@@ -109,11 +111,11 @@ En el subcircuito de los actuadores se muestra que tanto ventiladores como la bo
 
 En algunas imágenes presentadas anteriormente se ve un subcircuito llamado conversor, este es un convertidor de nivel lógico que funciona a base de la configuración de transistores mosfet mostrada en la siguiente imagen, fue necesario para poder comunicar algunos de los dispositivos que funcionaban a 5V con la esp32 que funciona a 3.3v. 
 
-![Imagen del esquematico convertidor](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20convertidores.png)
+![Imagen del esquemático convertidor](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/esquematico%20convertidores.png)
 
-### Diseño de PCB: Sebastian
+### Diseño de PCB: 
 
-Con el esquematico terminado se procedió a la asignación de huellas y ruteo de la PCB. En las siguientes imágenes se puede apreciar el ruteo de la cara superior el color rojo y de la inferior en color azul, ademas del modelo 3D de la placa. Partiendo del lado derecho, en el borde de la PCB se encuentra el conector de alimentación y los conectores de del modulo de botones, LDR, bomba de agua y las alarmas propuestas inicialmente. En el borde inferior están los conectores del sensor de ultra sonido y los ventiladores. En el borde del lado derecho se encuentran los conectores del sensor de temperatura DHT11, la pantalla y los pines que quedaron libres. 
+Con el esquemático terminado se procedió a la asignación de huellas y ruteo de la PCB. En las siguientes imágenes se puede apreciar el ruteo de la cara superior el color rojo y de la inferior en color azul, ademas del modelo 3D de la placa. Partiendo del lado derecho, en el borde de la PCB se encuentra el conector de alimentación y los conectores de del modulo de botones, LDR, bomba de agua y las alarmas propuestas inicialmente. En el borde inferior están los conectores del sensor de ultra sonido y los ventiladores. En el borde del lado derecho se encuentran los conectores del sensor de temperatura DHT11, la pantalla y los pines que quedaron libres. 
 
 ![PCB roja](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%20roja.png)
 ![PCB azul](https://github.com/JuanJesusRR/Proyecto_Embebidos-GabineteCultivo/blob/main/Images/PCB%20azul.png)
