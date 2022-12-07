@@ -78,14 +78,60 @@ En el siguiente diagrama de bloques se presenta de forma general el funcionamien
 ![Proyecto Embebidos-Diagrama de Bloques drawio](https://user-images.githubusercontent.com/43111878/206095913-e17599f7-1485-4163-8c89-4949745cb46b.png)
 
 ### Diagramas de flujo del sistema:  
-En el siguiente diagrama de flujos se presenta de forma general el paso a paso en el funcionamiento del sistema desde que el usuario lo inicia, hasta las acciones de control que tiene lugar en el gabinet.
+En el siguiente diagrama de flujos se presenta de forma general el paso a paso en el funcionamiento del sistema desde que el usuario lo inicia, hasta las acciones de control que tiene lugar en el gabinete.
 ![Proyecto Embebidos-Diagrama de Flujo drawio (1)](https://user-images.githubusercontent.com/43111878/206096352-a717f251-c144-4210-8f94-f45c08af8d85.png)
 
 
-### Subsistemas (Descripción) Juan
-#### Sensores: Juan
-#### Actuadores: Juan
+### Subsistemas (Descripción):
+Los siguientes son los periféricos clasificados según su función en el sistema sensores (medición de variables ambientales), actuadores (control o regulación de variables ambientales) y pantalla+botones (visualización y configuración)
+#### Sensores: 
+##### Sensor DHT11 (humedad y temperatura ambiente): 
+###### ¿Cómo funciona?
+El sensor de humedad cuenta con dos microsensores calibrados en función de la humedad relativa del área o la zona. Las magnitudes medidas por el sensor de humedad se transforman en una señal eléctrica normalizada, cuya intensidad suele estar comprendida entre 4 y 20 mA. Un material semiconductor es el encargado de determinar con precisión los valores de humedad y temperatura que se corresponden con la señal emitida [2].
+###### Especificaciones técnicas:
+- Voltaje de Operación: 3V - 5.5V DC
+- Rango de medición de humedad: De 20 a 90% RH
+- Precisión de medición de humedad: 2% RH
+- Resolución Humedad: 1%RH
+- Tiempo de sensado: 30 seg
+###### Especificaciones ambientales:
+- Rango de medición de temperatura: 0°C a 50 °C
+- Precisión de medición de temperatura: <±2 °C
+- Resolución Temperatura: 1°C
+##### Sensor hc-sr04 (Ultrasonido): 
+###### ¿Cómo funciona?
+Su función principal será medir la distancia entre el sensor y el agua permitiendo saber la cantidad de agua contenida en el tanque, así como en los tanques de fertilizante, así como la cantidad de fertilizante que se agrega a este [4].
+###### Especificaciones técnicas:
+- Voltaje de Operación: 5V DC
+- Corriente de reposo: < 2mA
+- Corriente de trabajo: 15mA
+- Rango de medición: 2cm a 450cm
+- Precisión: +- 3mm
+- Ángulo de apertura: 15°
+- Frecuencia de ultrasonido: 40KHz
+- Duración mínima del pulso de disparo TRIG (nivel TTL): 10 μS
+- Duración del pulso ECO de salida (nivel TTL): 100-25000 μS
+- Dimensiones: 45*20*15 mm
+- Tiempo mínimo de espera entre una medida y el inicio de otra 20ms (recomendable 50ms)
+##### LDR (Sensor de Luz): 
+###### ¿Cómo funciona?
+###### Especificaciones técnicas:
+
+#####  Sensor humedad del suelo (LM393): 
+###### ¿Cómo funciona? Este módulo Sensor de Humedad del suelo Resistivo Higrómetro, está pensado para el control de humedad del suelo o tierra de plantas. Las puntas del sensor están tratadas para resistir mejor la oxidación y alargar su vida útil. Consiste en una sonda con dos terminales separados adecuadamente y un módulo que contiene un integrado comparador LM393 muy estable, un led de encendido y otro de activación de salida digital. Ideal para producir un dispositivo de riego automático, para que así las plantas en su jardín no tengan a personas administrándolas. Además, cuenta con sensibilidad ajustable por medio del potenciómetro [5].
+###### Especificaciones técnicas:
+- Modelo: Sensor de Humedad del Suelo (Tierra) Resistivo
+- Voltaje de Alimentación DC (VCC): 3.3V ~ 5V
+- Voltaje de salida: 0V ~ 4.2V
+- Corriente: 35 mA
+- A0: Salida analógica que entrega una tensión proporcional a la humedad. Puede ser medida directamente desde un puerto analógico en un Microcontrolador, Arduino, entre otros.
+- D0: Salida digital; este módulo permite ajustar cuándo el nivel lógico en esta salida pasa de bajo a alto mediante el potenciómetro.
+
+#### Actuadores: 
+#### Pantalla +  Botones:
+
 ### System On chip:
+En el siguiente diagrama se enumera el hardware que fué útil y justico la escogencia de la SP32, como unidad central de procesamiento en el sistema.
 ![Proyecto Embebidos-SOC drawio](https://user-images.githubusercontent.com/43111878/206095988-792946c7-930e-4a38-92ec-c0f6c764edf0.png)
 
 ### Circuitos: 
@@ -186,3 +232,4 @@ https://user-images.githubusercontent.com/43111878/206095766-de0ba27a-a41f-49f6-
 * [2] OSEPP Electronics, "DHT11". [Online] Disponible: https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf¡
 * [3] ONSEMI, "Low Offset Voltage Dual Comparators - LM393". [Online] Disponible: https://www.onsemi.com/pdf/datasheet/lm393-d.pdf
 * [4] ELECFREAKS, "Ultrasonic Ranging Module HC - SR04". [Online] Disponible: https://www.electroschematics.com/wp-content/uploads/2013/07/HCSR04-datasheet-version-1.pdf
+* [5] Ferretrónica, "Modulo Sensor de Humedad del suelo Resistivo Higrometro". [Online] Disponible: https://ferretronica.com/products/modulo-sensor-de-humedad-del-suelo-resistivo-higrometro?variant=27942235406429&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr--lcNwvRxcVRxr2tQ2NvK12vXr9f7Y20zsXziXKhZf0gerRcjHxMMIaAgyZEALw_wcB
